@@ -18,7 +18,8 @@ which brings us to:
     * Multiple embeds on the same page? 
         *Eg: this page has 3 playlists embedded, these are the things they have in common, based on that we recommend...
     *The same kind of playlists they already create but taking into consideration both time of day and program open???
- 
+
+## Thoughts:  
 A lot of these sound SUPER not possible but it'd be cool if they were... 
 
 Alternate idea: is there a way to not necessarily use Spotify's API directly for all this but use, say, a python or JS script -> Spotify API (create playlist) -> embed code? 
