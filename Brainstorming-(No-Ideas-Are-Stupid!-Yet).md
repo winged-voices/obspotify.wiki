@@ -7,7 +7,8 @@ Obviously:
 * Currently playing (sync from web player or desktop) (not a print command as much as just ...showing up, though being able to do both is great) 
     * Does the embed allow you to fully integrate the web player? eg, can you just play Spotify fully within a program like Obsidian? 
     * Theoretically, you CAN dump almost all your library into one playlist (I have one like that) so...it's not entirely necessary 
-        * BUT that doesn't let you browse/let Spotify choose 
+        * BUT it makes everything really slow because it's Spotifiception
+        * ALSO that doesn't let you browse/let Spotify choose 
 which brings us to: 
 
 ## Recommendations 
