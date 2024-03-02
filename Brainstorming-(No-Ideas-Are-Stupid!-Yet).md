@@ -8,7 +8,7 @@ Obviously:
     * Does the embed allow you to fully integrate the web player? eg, can you just play Spotify fully within a program like Obsidian? 
     * Theoretically, you CAN dump almost all your library into one playlist (I have one like that) so...it's not entirely necessary 
         * BUT it makes everything really slow because it's Spotifiception
-        * ALSO that doesn't let you browse/let Spotify choose 
+        * ALSO that doesn't let you browse/let Spotify choose/you can't play with subfolders from embeds 
 which brings us to: 
 
 ## Recommendations 
