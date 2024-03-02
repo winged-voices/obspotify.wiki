@@ -15,16 +15,15 @@ which brings us to:
 * Is it possible to create a new playlist based on: 
     * Prior played songs in a given embed? 
     * Words or concepts (can Spotify pull from site title/content or note where it's embedded?? probably not, data sharing stuff) 
-    * Search terms? 
+    * Search terms?
+    * all playlists within a folder?  
     * Multiple embeds on the same page?
         * Eg: this page has 3 playlists embedded, these are the things they have in common, based on that we recommend...
-        * The same kind of playlists they already create but taking into consideration both time of day and program open???
+    * The same kind of playlists they already create (eg "you listen to this in the afternoon on Thursdays") but taking into consideration program open???
 
 ## Thoughts:  
-A lot of these sound SUPER not possible but it'd be cool if they were... 
+A lot of these sound **SUPER** not possible but it'd be cool if they were... 
 
-Alternate idea: is there a way to not necessarily use Spotify's API directly for all this but use, say, a python or JS script -> Spotify API (create playlist) -> embed code? 
-
-For example: if you can print what song you were playing and can pull a dataview list of songs you have played at certain times, then use recommendation engine to create 10-20 more songs based on those, create a playlist and embed.
-
-Other example: It brings up a field, you type in a concept like "dark academia", it pulls up songs frequently on playlists titled that. (There's probably something out there that does that already). -> API to put those on a playlist -> Embed   
+**Alternate idea:** is there a way to not necessarily use Spotify's API directly for all this but use, say, a python or JS script -> Spotify API (create playlist) -> embed code? 
+* For example: if you can print what song you were playing and can pull a dataview list of songs you have played at certain times, then use recommendation engine to create 10-20 more songs based on those, create a playlist and embed.
+* Another example: It brings up an input window, you type in a concept like "dark academia", it pulls up songs frequently on playlists titled that. (There's probably something out there that does that already). -> API to put those on a playlist -> Embed   
