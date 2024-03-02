@@ -15,7 +15,7 @@ which brings us to:
     * Prior played songs in a given embed? 
     * Words or concepts (can Spotify pull from site title/content or note where it's embedded?? probably not, data sharing stuff) 
     * Search terms? 
-    * Multiple embeds on the same page? 
+    * Multiple embeds on the same page?
         *Eg: this page has 3 playlists embedded, these are the things they have in common, based on that we recommend...
         *The same kind of playlists they already create but taking into consideration both time of day and program open???
 
